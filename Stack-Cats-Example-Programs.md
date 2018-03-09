@@ -2,6 +2,7 @@
 
 * Be sure to leave a -1 at the bottom of the output stack.
   * If the last output happens to be zero, it will be treated as part of the infinite bottom (and ignored).
+* `|` swaps only up to zero, be careful if some input or interim value can be zero.
 
 ## Cat Program
 
