@@ -18,6 +18,12 @@
 
 * Move the -1 around in order to flip the stack excluding it.
 
+### [7 bytes](https://tio.run/##Ky5JTM5OTiwp/v/fJlYxRDHa7v9/QwMFIwMFYwMFXRMDBYP/unkuAA "Stack Cats – Try It Online")
+
+    <]!T![>
+
+* Generate a -1 on top of the stack before flipping.
+
 ## Duplicate Single Input
 
 ### [17 bytes](https://tio.run/##Ky5JTM5OTiwp/v/fRsMuXtvKRlNLw85KO95G0@7/fyOT/7p5LgA "Stack Cats – Try It Online"), using the standard code structure
