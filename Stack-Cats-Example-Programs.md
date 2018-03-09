@@ -21,3 +21,14 @@
 [TIO-jejg5gm1]: https://tio.run/##Ky5JTM5OTiwp/v@/Jtquxia25v9/QwUjBWMFEwVTAA "Stack Cats – Try It Online"
 
 * Move the -1 around in order to flip the stack excluding it.
+
+## Duplicate Single Input
+
+### 17 bytes
+
+    <(>_+:<)*(>:+_<)>
+
+[Try it online!][TIO-jejhqf7f]
+
+[Stack Cats]: https://github.com/m-ender/stackcats
+[TIO-jejhqf7f]: https://tio.run/##Ky5JTM5OTiwp/v/fRsMuXtvKRlNLw85KO95G0@7/fyOT/7p5LgA "Stack Cats – Try It Online"
