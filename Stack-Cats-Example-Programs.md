@@ -31,12 +31,11 @@
 
 ## First Element
 
-### [3 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/OiL2/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online"), doesn't work with zero
+### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/2q4mOiK2xib2/39dQwMFIwMFXWOD/7p5LgA "Stack Cats – Try It Online")
 
-    [X]
+    [>|[X]|<]
 
-* Swap away the entire stack.
-* [`IXI` also works.](https://tio.run/##Ky5JTM5OTiwp/v/fM8Lz/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online")
+* Extract first and last(-1), then swap out the entire stack, then restore.
 
 ## Last Element
 
