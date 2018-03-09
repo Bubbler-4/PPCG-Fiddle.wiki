@@ -23,7 +23,7 @@
 
     <(>_+:<)*(>:+_<)>
 
-### [5 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/Rjteu@b/fyOT/7p5LgA "Stack Cats – Try It Online")
+### [5 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/Rjteu@b/fyOT/7p5LgA "Stack Cats – Try It Online"), nonzero input
 
     |+_+|
 
@@ -31,7 +31,7 @@
 
 ## First Element
 
-### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/2q4mOiK2xib2/39dQwMFIwMFXWOD/7p5LgA "Stack Cats – Try It Online")
+### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/2q4mOiK2xib2/39dQwMFIwMFXWOD/7p5LgA "Stack Cats – Try It Online"), nonzero input
 
     [>|[X]|<]
 
@@ -39,14 +39,28 @@
 
 ## Last Element
 
-### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouOiLWJrbm/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online")
+### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouOiLWJrbm/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online"), nonzero input
 
     |[>[X]<]|
 
 * Similar to First Element, but move two elements out of the reversed stack and restore them.
 
-## A - B
+## `(A,B) => B-A`
 
-### [5 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/PjoiNv7/f0MDBSPT/7p5LgA "Stack Cats – Try It Online"), doesn't work with zero
+### [11 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouPjoiNt4mtub/f0MDBSPT/7p5LgA "Stack Cats – Try It Online"), nonzero input
 
-    _[X]_
+    |[>_[X]_<]|
+
+* Outgolfs [the example](https://github.com/m-ender/stackcats/blob/master/examples/reversed-subtraction.sks) on the original repo.
+
+## `(A,B) => A-B`
+
+### [13 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtquJj46Ija@xia25v9/QwMFI9P/unkuAA "Stack Cats – Try It Online"), nonzero input
+
+    |[>|_[X]_|<]|
+
+## `(A,B) => A+B`
+
+### [13 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtpONz46IjZe1ya25v9/QwMFI9P/unkuAA "Stack Cats – Try It Online"), nonzero input
+
+    |[>-_[X]_-<]|
