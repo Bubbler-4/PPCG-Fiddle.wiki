@@ -11,7 +11,7 @@
 
 ## Reverse Input
 
-### [7 Bytes](https://tio.run/##Ky5JTM5OTiwp/v@/Jtquxia25v9/QwUjBWMFEwVTAA "Stack Cats – Try It Online")
+### [7 Bytes](https://tio.run/##Ky5JTM5OTiwp/v@/Jtquxia25v9/QwUjBWMFEwVTAA "Stack Cats – Try It Online"), nonzero input
 
     |[>|<]|
 
