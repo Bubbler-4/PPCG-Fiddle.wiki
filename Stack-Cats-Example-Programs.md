@@ -1,3 +1,8 @@
+## General Guideline
+
+* Be sure to leave a -1 at the bottom of the output stack.
+  * If the last output happens to be zero, it will be treated as part of the infinite bottom (and ignored).
+
 ## Cat Program
 
 ### [0 Bytes](https://tio.run/##Ky5JTM5OTiwp/g8EhgpGCsYKJgqmAA "Stack Cats – Try It Online")
@@ -18,15 +23,15 @@
 
     <(>_+:<)*(>:+_<)>
 
-### [7 bytes](https://tio.run/##Ky5JTM5OTiwp/v/fJjZeOz7a7v9/I5P/unkuAA "Stack Cats – Try It Online")
+### [5 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/Rjteu@b/fyOT/7p5LgA "Stack Cats – Try It Online")
 
-    <]_+_[>
+    |+_+|
 
-* Swap away the -1.
+* Clever use of `|`, which flips the two at the start and three at the end. Also looks like a robotic emoji.
 
 ## First Element
 
-### [3 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/OiL2/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online")
+### [3 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/OiL2/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online"), doesn't work with zero
 
     [X]
 
@@ -40,3 +45,9 @@
     |[>[X]<]|
 
 * Similar to First Element, but move two elements out of the reversed stack and restore them.
+
+## A - B
+
+### [5 bytes](https://tio.run/##Ky5JTM5OTiwp/v8/PjoiNv7/f0MDBSPT/7p5LgA "Stack Cats – Try It Online"), doesn't work with zero
+
+    _[X]_
