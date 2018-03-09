@@ -41,3 +41,5 @@
 
 [Stack Cats]: https://github.com/m-ender/stackcats
 [TIO-jejicdpx]: https://tio.run/##Ky5JTM5OTiwp/v/fJjZeOz7a7v9/I5P/unkuAA "Stack Cats – Try It Online"
+
+* Swap away the -1.
