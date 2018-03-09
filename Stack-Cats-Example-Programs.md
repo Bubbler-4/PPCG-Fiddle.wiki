@@ -24,7 +24,7 @@
 
 ## Duplicate Single Input
 
-### 17 bytes
+### 17 bytes, using the standard code structure
 
     <(>_+:<)*(>:+_<)>
 
@@ -32,3 +32,12 @@
 
 [Stack Cats]: https://github.com/m-ender/stackcats
 [TIO-jejhqf7f]: https://tio.run/##Ky5JTM5OTiwp/v/fRsMuXtvKRlNLw85KO95G0@7/fyOT/7p5LgA "Stack Cats – Try It Online"
+
+### 7 bytes
+
+    <]_+_[>
+
+[Try it online!][TIO-jejicdpx]
+
+[Stack Cats]: https://github.com/m-ender/stackcats
+[TIO-jejicdpx]: https://tio.run/##Ky5JTM5OTiwp/v/fJjZeOz7a7v9/I5P/unkuAA "Stack Cats – Try It Online"
