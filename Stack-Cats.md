@@ -27,6 +27,4 @@
 * `/` Swap stack with the left and move to left; `\` Swap stack with the right and move to right
 * `X` Swap two adjacent stacks
 
-## Example Programs
-
-### TBD
+## [[Example Programs | Stack Cats/Example Programs]]
