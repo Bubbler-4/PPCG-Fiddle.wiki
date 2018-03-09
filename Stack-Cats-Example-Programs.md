@@ -43,3 +43,14 @@
 [TIO-jejicdpx]: https://tio.run/##Ky5JTM5OTiwp/v/fJjZeOz7a7v9/I5P/unkuAA "Stack Cats – Try It Online"
 
 * Swap away the -1.
+
+## First Element
+
+### 3 bytes
+
+    IXI
+
+[Try it online!][TIO-jejix5z5]
+
+[Stack Cats]: https://github.com/m-ender/stackcats
+[TIO-jejix5z5]: https://tio.run/##Ky5JTM5OTiwp/v/fM8Lz/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online"
