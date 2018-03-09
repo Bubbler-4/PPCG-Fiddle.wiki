@@ -32,3 +32,11 @@
 
 * Swap away the entire stack.
 * [`IXI` also works.](https://tio.run/##Ky5JTM5OTiwp/v/fM8Lz/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online")
+
+## Last Element
+
+### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouOiLWJrbm/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online")
+
+    |[>[X]<]|
+
+* Similar to First Element, but move two elements out of the reversed stack and restore them.
