@@ -44,6 +44,12 @@
 
 * Extract first and last(-1), then swap out the entire stack, then restore.
 
+### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v/fStEqOiIWSP7/r2tooGBkoKBrbPBfN88FAA "Stack Cats – Try It Online")
+
+    :!:[X]:!:
+
+* Same as the original repo's one.
+
 ## Last Element
 
 ### [9 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouOiLWJrbm/39DAwUjAwVdY4P/unkuAA "Stack Cats – Try It Online"), nonzero input
