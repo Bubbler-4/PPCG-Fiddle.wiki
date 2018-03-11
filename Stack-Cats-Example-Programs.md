@@ -60,7 +60,7 @@
 
 ## `(A,B) => B-A`
 
-### [11 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouPjoiNt4mtub/f0MDBSPT/7p5LgA "Stack Cats – Try It Online"), nonzero input
+### [11 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtouPjoiNt4mtub/f0MDBSPT/7p5LgA "Stack Cats – Try It Online"), nonzero input & output
 
     |[>_[X]_<]|
 
@@ -68,12 +68,12 @@
 
 ## `(A,B) => A-B`
 
-### [13 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtquJj46Ija@xia25v9/QwMFI9P/unkuAA "Stack Cats – Try It Online"), nonzero input
+### [13 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtquJj46Ija@xia25v9/QwMFI9P/unkuAA "Stack Cats – Try It Online"), nonzero input & output
 
     |[>|_[X]_|<]|
 
 ## `(A,B) => A+B`
 
-### [13 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtpONz46IjZe1ya25v9/QwMFI9P/unkuAA "Stack Cats – Try It Online"), nonzero input
+### [13 bytes](https://tio.run/##Ky5JTM5OTiwp/v@/JtpONz46IjZe1ya25v9/QwMFI9P/unkuAA "Stack Cats – Try It Online"), nonzero input & output
 
     |[>-_[X]_-<]|
