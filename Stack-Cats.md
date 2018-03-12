@@ -41,6 +41,7 @@
 
 * Create a routine that does something meaningful on an empty stack, both *normally* and *reversed*, probably with the center of `<X>`.
   * Best suited for `kolmogorov-complexity` challenges (without input), but not sure for the others (definitely harder, if not tad impossible to work out by hand).
+  * Maybe we can catalog such command sequences for future reference.
   * Possible Targets, no input (in increasing complexity)
     * [1 to 10](https://codegolf.stackexchange.com/questions/86075/print-numbers-from-1-to-10)
     * [10-by-10 Stars](https://codegolf.stackexchange.com/questions/88653/print-a-10-by-10-grid-of-asterisks)
