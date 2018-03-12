@@ -41,5 +41,30 @@
 
 * Create a routine that does something meaningful on an empty stack, both *normally* and *reversed*, probably with the center of `<X>`.
   * Best suited for `kolmogorov-complexity` challenges (without input), but not sure for the others (definitely harder, if not tad impossible to work out by hand).
+  * Possible Targets, no input (in increasing complexity)
+    * [1 to 10](https://codegolf.stackexchange.com/questions/86075/print-numbers-from-1-to-10)
+    * [10-by-10 Stars](https://codegolf.stackexchange.com/questions/88653/print-a-10-by-10-grid-of-asterisks)
+    * [Output Programming Language Name](https://codegolf.stackexchange.com/questions/107964/output-programming-language-name)
+      * No valid Stack Cats command in "Stack Cats" :P
+    * [Alnum and Underscore](https://codegolf.stackexchange.com/questions/85666/print-all-alphanumeric-characters-plus-underscore)
+    * [Diagonal Alphabet](https://codegolf.stackexchange.com/questions/125117/diagonal-alphabet)
+    * [Tabula Recta](https://codegolf.stackexchange.com/questions/86986/print-a-tabula-recta)
+    * [Kolmogorov Shifter](https://codegolf.stackexchange.com/questions/155731/kolmogorov-shifter)
+    * [Hello, World!](https://codegolf.stackexchange.com/questions/55422/hello-world)
+    * [All Your Base Are Belong To Us](https://codegolf.stackexchange.com/questions/19171/all-your-base-are-belong-to-us-restricted)
+      * Base score -50, extra -10 if `T` is not used.
+    * [Fizz Buzz](https://codegolf.stackexchange.com/questions/58615/1-2-fizz-4-buzz)
+    * [HTML Colors](https://codegolf.stackexchange.com/questions/102781/output-the-html-colors)
+    * [24- and 12-hour](https://codegolf.stackexchange.com/questions/80974/24-and-12-hour-times)
+    * [Alphabet Staircase](https://codegolf.stackexchange.com/questions/153161/confusing-alphabet-staircase)
+    * [L-phabet](https://codegolf.stackexchange.com/questions/87064/print-output-the-l-phabet)
+    * [Hare Krishna](https://codegolf.stackexchange.com/questions/117842/hare-krishna-hare-krishna-krishna-krishna-hare-hare)
+    * [Benzene Icon](https://codegolf.stackexchange.com/questions/128104/draw-hyperneutrinos-benzene-hegaxon-icon-in-ascii)
+    * [Happy Birthday](https://codegolf.stackexchange.com/questions/39752/sing-happy-birthday-to-your-favourite-programming-language)
+  * Possible targets, simple input
+    * [Th...what?](https://codegolf.stackexchange.com/questions/50331/thorough-though-thoreau-threw-troll-throws-through-tough-troughs)
+    * [Opposite of Digital Root](https://codegolf.stackexchange.com/questions/123258/opposite-of-the-digital-root)
+    * [Chessboard, Black or White?](https://codegolf.stackexchange.com/questions/73297/output-all-the-white-or-black-squares-of-a-chessboard)
+    * [Double Knot](https://codegolf.stackexchange.com/questions/50484/ascii-art-of-the-day-1-double-knot)
 * Utilize various conditionals `T`, `I`, `|`
   * Especially `|` which can produce arbitrarily large set of results based on the position of zero?
