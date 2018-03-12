@@ -40,6 +40,6 @@
 ### Efficient use of code space? (Aiming for [Stack Cats Open Bounty](https://codegolf.meta.stackexchange.com/a/14846/78410))
 
 * Create a routine that does something meaningful on an empty stack, both *normally* and *reversed*, probably with the center of `<X>`.
-  * Best suited for `kolmogorov-complexity` challenges, but not sure for the others (definitely harder, if not tad impossible to work out by hand).
+  * Best suited for `kolmogorov-complexity` challenges (without input), but not sure for the others (definitely harder, if not tad impossible to work out by hand).
 * Utilize various conditionals `T`, `I`, `|`
   * Especially `|` which can produce arbitrarily large set of results based on the position of zero?
