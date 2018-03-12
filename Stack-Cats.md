@@ -44,6 +44,8 @@
   * Possible Targets, no input (in increasing complexity)
     * [1 to 10](https://codegolf.stackexchange.com/questions/86075/print-numbers-from-1-to-10)
     * [10-by-10 Stars](https://codegolf.stackexchange.com/questions/88653/print-a-10-by-10-grid-of-asterisks)
+    * [Exponential-ish Sequence](https://codegolf.stackexchange.com/questions/151905/exponential-ish-number-sequence)
+    * [Any Digital Permutation](https://codegolf.stackexchange.com/questions/146005/any-digital-permutation)
     * [Output Programming Language Name](https://codegolf.stackexchange.com/questions/107964/output-programming-language-name)
       * No valid Stack Cats command in "Stack Cats" :P
     * [Alnum and Underscore](https://codegolf.stackexchange.com/questions/85666/print-all-alphanumeric-characters-plus-underscore)
