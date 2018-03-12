@@ -44,7 +44,7 @@
   * Maybe we can catalog such command sequences for future reference.
   * Possible Targets, no input (in increasing complexity)
     * [1 to 10](https://codegolf.stackexchange.com/questions/86075/print-numbers-from-1-to-10)
-      * [28 + 4 (-nm)](https://tio.run/##Ky5JTM5OTiwp/v9fV8NKMR6EdON142Ptqm2s4nUVrWJrY200df8DpfNyXQA "Stack Cats – Try It Online") with "discard the other half" strategy
+      * [28 + 4 (-nm)](https://tio.run/##hZLBasMwDIbve4q/tzagkITQQwg57bjTdgwmZMXQ0MYusVmhpc/eSZCsS4o3YWOBvs9Yws63u8Ou9e5@p3WxamRRQ42qrmXR0KpQN1VuiIsIRZ2qF4DFUBmJAlWSUDplmTgIaXWGkcxA2ZTloyMaPWl1jpHMf5wc24fDsbQE3U5omsxYQFVzVvHDuZU6WnDA9Vf@rnvdf@oByZJCWcxvM0giPuI4frqRg6c/Yw2lf9AyFPWgZdKCwkQBGrjxfrP2hPO@O2oYdA7Gelz0YEMOVCkd2i@NY@v@YXnga37DhvBx6E7we41BO89fzfSv3w "Stack Cats – Try It Online") with "discard the other half" strategy
     * [10-by-10 Stars](https://codegolf.stackexchange.com/questions/88653/print-a-10-by-10-grid-of-asterisks)
     * [Exponential-ish Sequence](https://codegolf.stackexchange.com/questions/151905/exponential-ish-number-sequence)
     * [Any Digital Permutation](https://codegolf.stackexchange.com/questions/146005/any-digital-permutation)
