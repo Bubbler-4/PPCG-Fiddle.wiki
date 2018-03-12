@@ -28,3 +28,18 @@
 * `X` Swap two adjacent stacks
 
 ## [[Example Programs | Stack Cats/Example Programs]]
+
+## Golfing in Stack Cats
+
+### Brute force
+
+* Commonly used for simple tasks without needing to use a loop.
+
+### Use of standard `<(...)*(...)>` or similar, in order to ignore half of the program
+
+### Efficient use of code space? (Aiming for [Stack Cats Open Bounty](https://codegolf.meta.stackexchange.com/a/14846/78410))
+
+* Create a routine that does something meaningful on an empty stack, both *normally* and *reversed*, probably with the center of `<X>`.
+  * Best suited for `kolmogorov-complexity` challenges, but not sure for the others (definitely harder, if not tad impossible to work out by hand).
+* Utilize various conditionals `T`, `I`, `|`
+  * Especially `|` which can produce arbitrarily large set of results based on the position of zero?
