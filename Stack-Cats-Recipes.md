@@ -12,4 +12,4 @@ Depends on the initial configuration on the opening stack.
 * Five Times: `[1,1]`
 * Six times: `[1,-2]`
 
-Any numbers do as long as the ratio is as intended.
+Any numbers do as long as the ratio is as intended and the multiplier is not zero.
